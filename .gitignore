@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data artifacts
+dataset/raw/
+dataset/cleaned/
+dataset/train/
+dataset/test/
+dataset/validation/
+dataset/processed/
+
+# Models and evaluation outputs
+models/face_detector.tflite
+models/checkpoints/
+models/final/
+models/eval/
+
+# Logs and TensorBoard
+logs/
+runs/
+*.log
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
