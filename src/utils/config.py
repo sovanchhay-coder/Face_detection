@@ -37,11 +37,11 @@ NUM_WORKERS = 0
 MODEL_NAMES = ["resnet50", "efficientnet_b3"]
 
 # Two-stage transfer-learning schedule.
-# Tuned for Colab Pro: 150 epochs total per model (100 head + 50 fine-tune).
+# 200 epochs total per model (120 head + 80 fine-tune).
 LR_HEAD = 2e-4
 LR_FINE = 2e-5
-EPOCHS_HEAD = 100
-EPOCHS_FINE = 50
+EPOCHS_HEAD = 120
+EPOCHS_FINE = 80
 # Set to 0 to disable early stopping and always run all epochs.
 EARLY_STOPPING_PATIENCE = 0
 # Hard safety switch: when True, always run all configured epochs.
